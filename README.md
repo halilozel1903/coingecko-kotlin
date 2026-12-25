@@ -5,10 +5,10 @@
 <p align="center">
   <a href="https://github.com/halilozel1903/coingecko-kotlin/actions/workflows/ci.yml"><img src="https://github.com/halilozel1903/coingecko-kotlin/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <a href="https://jitpack.io/#halilozel1903/coingecko-kotlin"><img src="https://jitpack.io/v/halilozel1903/coingecko-kotlin.svg" alt="JitPack"></a>
-  <img src="https://img.shields.io/badge/Kotlin-2.4-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin 2.4">
+  <img src="https://img.shields.io/badge/Kotlin-2.5-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin 2.5">
   <img src="https://img.shields.io/badge/CoinGecko%20API-v3-14804A" alt="CoinGecko API v3">
   <img src="https://img.shields.io/badge/Ktor-3.6-087CFA?logo=ktor&logoColor=white" alt="Ktor 3.6">
-  <img src="https://img.shields.io/badge/Jetpack%20Compose-BOM%202026.09-4285F4?logo=jetpackcompose&logoColor=white" alt="Jetpack Compose">
+  <img src="https://img.shields.io/badge/Jetpack%20Compose-BOM%202026.12-4285F4?logo=jetpackcompose&logoColor=white" alt="Jetpack Compose">
   <img src="https://img.shields.io/badge/minSdk-26-3DDC84?logo=android&logoColor=white" alt="minSdk 26 (sample)">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT License"></a>
 </p>
@@ -108,10 +108,10 @@ Then the dependency:
 
 ```kotlin
 dependencies {
-    implementation("com.github.halilozel1903.coingecko-kotlin:coingecko:1.0.0")
+    implementation("com.github.halilozel1903.coingecko-kotlin:coingecko:1.1.0")
 
     // Optional: use OkHttp instead of Ktor's CIO engine.
-    implementation("io.ktor:ktor-client-okhttp:3.6.0")
+    implementation("io.ktor:ktor-client-okhttp:3.6.3")
 }
 ```
 
@@ -291,15 +291,24 @@ The sample is keyless. To build it with a Demo key, set `COINGECKO_DEMO_API_KEY`
 | `coingecko` | Pure Kotlin/JVM: `CoinGeckoClient`, queries, `RetryPolicy`, models. Published as `coingecko` |
 | `sample` | The Compose crypto tracker, with screenshot scenes |
 
+## Requirements
+
+- Any JVM or Android project on Java 17
+- To build this repository: JDK 17 or newer and Android SDK 37.2; the Gradle wrapper downloads the rest
+
 ## Tech stack
 
-Kotlin 2.4 · Ktor 3.6 (CIO, OkHttp) · kotlinx.serialization · kotlinx.coroutines · AGP 9.4 with built-in Kotlin · Gradle 9.6 · Jetpack Compose (BOM 2026.09) · Material 3 · Coil 3 (sample) · GitHub Actions with Android emulators
+Kotlin 2.5 · Ktor 3.6 (CIO, OkHttp) · kotlinx.serialization · kotlinx.coroutines · AGP 9.5 with built-in Kotlin · Gradle 9.9 · Jetpack Compose (BOM 2026.12) · Material 3 · Coil 3 (sample) · GitHub Actions with Android emulators
 
 ## Data source and attribution
 
 All market data comes from the [CoinGecko API](https://www.coingecko.com/en/api). As CoinGecko's terms ask, apps that show it should credit it; the sample shows "Data provided by CoinGecko" with a link to CoinGecko on every screen, and you should do the same in your app. Coin names, logos and descriptions belong to their owners and to CoinGecko. Check CoinGecko's [API terms](https://www.coingecko.com/en/api_terms) and rate limits before you ship; the keyless tier is meant for light use, and a free Demo key is the better choice for an app with real users. This project is not affiliated with CoinGecko.
 
 Nothing here is financial advice.
+
+## Contributing
+
+Issues and pull requests are welcome. Please run `./gradlew test` before opening a PR.
 
 ## License
 
