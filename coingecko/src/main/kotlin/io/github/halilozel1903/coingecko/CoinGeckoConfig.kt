@@ -37,7 +37,7 @@ public class CoinGeckoConfig internal constructor() {
     public var transport: CoinGeckoTransport? = null
 
     /** Sent with every request. */
-    public var userAgent: String = "coingecko-kotlin/1.0.0 (+https://github.com/halilozel1903/coingecko-kotlin)"
+    public var userAgent: String = "coingecko-kotlin/1.1.0 (+https://github.com/halilozel1903/coingecko-kotlin)"
 
     /** Timeout of one request, in milliseconds. */
     public var requestTimeoutMillis: Long = 30_000

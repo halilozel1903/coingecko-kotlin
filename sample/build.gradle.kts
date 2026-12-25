@@ -15,7 +15,7 @@ android {
         minSdk = 26
         targetSdk = 37
         versionCode = 1
-        versionName = "1.0.0"
+        versionName = "1.1.0"
         // Optional: a free CoinGecko Demo key from the environment. Empty (the default) uses the keyless public tier.
         val demoKey = providers.environmentVariable("COINGECKO_DEMO_API_KEY").orElse("").get()
         buildConfigField("String", "COINGECKO_DEMO_API_KEY", "\"" + demoKey.replace("\"", "") + "\"")

@@ -58,7 +58,7 @@ class MainActivity : ComponentActivity() {
                 .addInterceptor { chain ->
                     chain.proceed(
                         chain.request().newBuilder()
-                            .header("User-Agent", "coingecko-kotlin-sample/1.0.0 (+https://github.com/halilozel1903/coingecko-kotlin)")
+                            .header("User-Agent", "coingecko-kotlin-sample/1.1.0 (+https://github.com/halilozel1903/coingecko-kotlin)")
                             .build(),
                     )
                 }

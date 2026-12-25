@@ -70,7 +70,7 @@ object Repositories {
         // Shares OkHttp with Coil. Keyless unless a Demo key was given at build time (COINGECKO_DEMO_API_KEY).
         engine = OkHttp.create()
         demoApiKey = BuildConfig.COINGECKO_DEMO_API_KEY.ifBlank { null }
-        userAgent = "coingecko-kotlin-sample/1.0.0 (+https://github.com/halilozel1903/coingecko-kotlin)"
+        userAgent = "coingecko-kotlin-sample/1.1.0 (+https://github.com/halilozel1903/coingecko-kotlin)"
         retryPolicy = policy
     }
 
